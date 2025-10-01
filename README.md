@@ -1,4 +1,4 @@
-# ☁️ Cloud High
+# ☁️ Weather App
 
 A clean and responsive weather application built using **React** that allows users to search for real-time weather data by city name. It fetches accurate weather information using the **OpenWeatherMap API** and displays it in a user-friendly interface with animated icons.
 
@@ -20,17 +20,9 @@ A clean and responsive weather application built using **React** that allows use
 
 ---
 
-## 📸 Screenshots
-
-> _(screenshots)_
-
----
-
 ## 🛠️ Technologies Used
 
 - **React** – Frontend framework
-
-- **React Hooks** – For state and lifecycle
 
 - **Axios** – For API requests
 
@@ -46,8 +38,8 @@ A clean and responsive weather application built using **React** that allows use
 
 ```bash
 
-git clone https://github.com/your-username/cloud-high.git
-cd cloud-high
+git clone https://github.com/Avi20030/weather-app.git
+cd weather-app
 
 ```
 
@@ -81,28 +73,6 @@ REACT_APP_WEATHER_API_KEY=your_api_key_here
 ```
 
 Or directly update the `apiKeys.js` file inside `/src`.
-
----
-
-## 📁 Folder Structure
-
-```
-
-cloud-high/
-├── public/
-│ └── images/
-│ └── background.jpg
-├── src/
-│ ├── components/
-│ ├── App.js
-│ ├── App.css
-│ ├── forcast.js
-│ ├── currentLocation.js
-│ └── apiKeys.js
-├── .env
-└── README.md
-
-```
 
 ---
 
